@@ -3,8 +3,7 @@ const target = 6;
 function twoSum(nums: number[], target: number){
     const seen = new Map<number , number>();
 
-    for (let i=0; i<nums.length;i++){
-        
+    for (let i=0; i<nums.length;i++){   
         const diff = target - nums[i];
 
         if (seen.has(diff)){
@@ -12,7 +11,6 @@ function twoSum(nums: number[], target: number){
         }
         seen.set(nums[i],i)
     }
-    
 };
 
 console.log(twoSum(nums,target))
