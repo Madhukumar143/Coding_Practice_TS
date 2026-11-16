@@ -11,4 +11,4 @@ function sorting(element:number[]):number[]{
 }
 
 
-console.log(sorting([1,4,2,5,8,3,9,4]))
+console.log(sorting([1,4,2,4,5,8,9,3,9,4]))

@@ -1,29 +1,15 @@
-let array : number [] = [7,7,7]
+let array : number [] = [1,2,3,4,5,6,9,6,4,7,8]
 
 function largest_element(element:number []): number|undefined {
-    /*let left = 0 
-    let right = element.length-1
     let max = element[0]
-    let second_max = element[0]
-    while (left <= right){
-        if (element[left]>element[right]){
-            if (element[left]>max){
-                second_max = max
-                max = element[left]
-                
-            }
+    for(let i =1 ; i<element.length;i++){
+        if (element[i]>max){
+            max = element[i]
         }
-        else{
-            if (element[right]>max){
-                second_max = max
-                max = element[right]
-            }
-        }
-    left++
-    right--
     }
-
-    return second_max*/
+    return max
+/*
+    return second_max
     let max = element[0]
     let second_max = -Infinity
 
@@ -37,10 +23,8 @@ function largest_element(element:number []): number|undefined {
         }
     }
 
-    return second_max === -Infinity ? undefined : second_max
-
-
+    return second_max === -Infinity ? undefined : second_max*/
+    
 }
 
 console.log(largest_element(array))
-
