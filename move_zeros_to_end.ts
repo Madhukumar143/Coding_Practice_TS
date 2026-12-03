@@ -22,7 +22,7 @@
 
 console.log(Move_toend([1,4,2,6,0,4,0,6,0,3,2,5,0,3]))
 
-*/
+
 
 function move_toend(new_array: number[]): number[] {
     for (let i = 0; i <new_array.length; i++) {
@@ -37,5 +37,18 @@ function move_toend(new_array: number[]): number[] {
     return new_array
 }
 
+
+console.log(move_toend([1,4,2,6,0,4,0,6,0,3,2,5,0,3,4]))*/
+
+function move_toend(new_array: number[]): number[] {
+    for(let i=0;i<new_array.length;i++){
+        if (new_array[i]===0){
+            new_array.splice(i,1)
+            new_array.push(0)
+        }
+    }
+
+    return new_array
+}
 
 console.log(move_toend([1,4,2,6,0,4,0,6,0,3,2,5,0,3,4]))

@@ -1,30 +1,15 @@
-let array : number [] = [1,2,3,4,5,6,9,6,4,7,8]
+let arr =  [100, 45, 23, 67, 12, 89, 34,-4, 88]
 
-function largest_element(element:number []): number|undefined {
-    let max = element[0]
-    for(let i =1 ; i<element.length;i++){
-        if (element[i]>max){
-            max = element[i]
-        }
+let largest = -Infinity
+let secondLargest = -Infinity
+
+for (let i of arr) {
+    if (i >largest){
+        secondLargest = largest
+        largest=i
     }
-    return max
-/*
-    return second_max
-    let max = element[0]
-    let second_max = -Infinity
-
-    for (const ele of element){
-        if (ele > max){
-            second_max = max
-            max= ele
-        }
-        else if(ele>second_max && ele != max){
-            second_max = ele
-        }
+    if (i>secondLargest && i<largest){
+        secondLargest = i
     }
-
-    return second_max === -Infinity ? undefined : second_max*/
-    
 }
-
-console.log(largest_element(array))
+console.log(largest,secondLargest)
